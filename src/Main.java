@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 import java.util.HashSet;
-import java.util.List;
+import java.util.Random;
 
 public class Main {
     public static void main(String[] args) {
@@ -27,6 +27,15 @@ public class Main {
         return false;
     }
     public static Rectangle generateRandomRectangle(){
-        return new Rectangle((int) (Math.random() * 51),(int) (Math.random() * 51),(int) (Math.random() * 41 + 10),(int) (Math.random() * 6 + 5));
+
+        Random random = new Random();
+        int x = random.nextInt(51);
+        int y = random.nextInt(51);
+        int length = random.nextInt(41) + 10;
+        int width = random.nextInt(6) + 5;
+
+
+
+        return new Rectangle(length, width, x, y);
     }
 }
